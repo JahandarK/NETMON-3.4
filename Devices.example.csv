@@ -1,0 +1,8 @@
+﻿IP;YER;TIP;AKTIV
+192.168.1.1;Ofis-Router;Router;Bəli
+192.168.1.2;Ofis-Switch-1;Switch;Bəli
+192.168.1.10;Anbar-AP-1;Access Point;Bəli
+192.168.1.20;Giris-Kamera-1;Camera;Bəli
+192.168.1.30;Giris-FaceID;Fingerprint;Bəli
+192.168.1.40;Muhasibat-Printer;Printer;Xeyr
+192.168.1.50;Yeni kamera üçün;Rezerv;
